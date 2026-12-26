@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "namespace": "fictional-bank",
+  "account": "demo-account",
+  "currency": "INR",
+  "scale": 2,
+  "date_format": "%d/%m/%Y",
+  "columns": {"id": "Reference", "date": "Booked", "description": "Narration", "amount": "Signed INR"},
+  "opening": "5000.00",
+  "expected_closing": "4600.00"
+}

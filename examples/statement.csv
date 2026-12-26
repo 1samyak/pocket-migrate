@@ -1,0 +1,5 @@
+Reference,Booked,Narration,Signed INR
+T1,01/01/2026,Fictional shop,-250.00
+T1,01/01/2026,Fictional shop,-250.00
+T2,01/01/2026,Fictional shop,-250.00
+R1,02/01/2026,Fictional refund for T1,100.00
